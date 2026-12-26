@@ -1,4 +1,4 @@
-# Exact random-time uniform mixing on all cycle graphs — Lean formal proof and reproduction package
+# Uniform Average Mixing of Continuous-Time Quantum Walks on All Cycle Graphs — Lean formal proof and reproduction package
 
 This repository contains the machine-checked cycle graph theorem and its standalone reproduction package. See [verification evidence](VERIFICATION.md), [rights and third-party material](RIGHTS.md), and [mathematical references](REFERENCES.md). The account hosting this repository does not establish the author byline of a separate anonymous manuscript.
 
@@ -8,6 +8,8 @@ This repository contains the machine-checked cycle graph theorem and its standal
 - [Complete mathematical supplement](artifacts/mathematical-supplement.pdf)
 - [Standalone Lean reproduction ZIP](artifacts/lean-reproduction.zip) · [Exact arithmetic certificates](artifacts/arithmetic-certificates.zip)
 - [Editable LaTeX sources and artifact checksums](artifacts/README.md)
+
+The manuscript titles and running headers were revised to follow the established term “uniform average mixing”; the mathematical text, Lean source, and verification results are unchanged. The initially published version remains available at commit `d74abbf55ec40e9fcc62e64f11ff8dc240ceac51`.
 
 All three manuscripts omit personal bylines and include an AI-use disclosure. The formal result is verified; external peer review and priority are separate questions.
 

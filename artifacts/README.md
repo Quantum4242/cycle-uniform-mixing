@@ -1,11 +1,13 @@
 # Publication files and reproduction downloads
 
 ## Anonymous research manuscripts
+
+**Uniform Average Mixing of Continuous-Time Quantum Walks on All Cycle Graphs** / **全体环图上连续时间量子行走的均匀平均混合**
 - [English paper](paper-en.pdf) (21 pages)
 - [中文论文](paper-zh.pdf) (21 pages)
 - [Mathematical supplement](mathematical-supplement.pdf) (54 pages)
 
-All three are compiled publication-layout documents, without a personal byline, affiliation, contact details or PDF-author metadata. AI-use disclosure appears at the end of the substantive text. These are machine-checked research results with internal mathematical review, not a claim of external peer review or exclusive priority.
+The title-only revision preserves all mathematical content and the 21/21/54-page layout. The original publication remains in Git history. All three are compiled publication-layout documents, without a personal byline, affiliation, contact details or PDF-author metadata. AI-use disclosure appears at the end of the substantive text. These are machine-checked research results with internal mathematical review, not a claim of external peer review or exclusive priority.
 
 ## Editable sources and reproducibility
 - [English LaTeX source](paper-en-latex.zip)

@@ -7,39 +7,39 @@
   "artifacts": [
     {
       "name": "paper-en.pdf",
-      "sha": "964e7dc130d057db76038f1f93bedbdf4d238429",
-      "sha256": "25ab944abb0767519312646a0eb538a7a99ef19dbbd8d195986fd23116f92eb3",
-      "size": 396313
+      "sha": "ff00df0db90e1da3bc27844aaf92c8030339192c",
+      "sha256": "9c8b2bb8a4e42c34a12631578e7e85eb779db42ddf3578f848d50bc5ad68135c",
+      "size": 396699
     },
     {
       "name": "paper-zh.pdf",
-      "sha": "3b4c7b9de6da0c6dd76fe704b65169406692dcdf",
-      "sha256": "b0f1774764d891ee13069c48a818d90df0e376847300e8e14d7e4e71183e0811",
-      "size": 370334
+      "sha": "0a47e9b643c0e17d89bc623a739103ffb2b905d9",
+      "sha256": "c3c0aefc7770b1e9667532426e9cead91953d77173a2de7bb25cb03af0ba115e",
+      "size": 370664
     },
     {
       "name": "mathematical-supplement.pdf",
-      "sha": "fa1bd35492a56771925628a900d744fa4e79530e",
-      "sha256": "6cb732164b92af450a6f339ee87bfa166ed4b59acc64507c554cfcc15120bc35",
-      "size": 570561
+      "sha": "2e35f0fd279efa4f4b6ddf9aa7bb00ae86bb458a",
+      "sha256": "af9d93621d8b3688fefea44e8aa9cce8a3756f699df6630847ff9138f1c8df17",
+      "size": 571040
     },
     {
       "name": "paper-en-latex.zip",
-      "sha": "4216b9b1c804b00196e7fabe91bc0a97254bade8",
-      "sha256": "b372d0f34514ae8ab390708f92a3ac9932749489f5eac960ee22141b127583ad",
-      "size": 51369
+      "sha": "8c04439ff6263abe868baf831bb7847084766db4",
+      "sha256": "53ea9930be86623a164b21ac205bb2d69108ef05cca66b0f2028c87ff7ae6fa7",
+      "size": 51373
     },
     {
       "name": "paper-zh-latex.zip",
-      "sha": "fcf827d80844aa37fb617563eea4c378dd41cef2",
-      "sha256": "2cc935e9679bc122c17ee42d30eb10f7b0d3d75a32ae80ebf1a6de1b49f2bb0a",
-      "size": 53788
+      "sha": "28e0db977d5078df97af207341ecb7c3b0a43344",
+      "sha256": "37abf1029d6ad7868832bc58a7cdf32506d82797702e302e320f112aaea6f6f7",
+      "size": 53792
     },
     {
       "name": "mathematical-supplement-latex.zip",
-      "sha": "478c0d7d851bc8526e987710744e4c2632c129cd",
-      "sha256": "6d5d8ffaef7d50f33da2b90c59a073c0db90201808df3a88c8ed84f1f25edcd6",
-      "size": 126402
+      "sha": "ce4c6323026bab0edfc1e9533dca9fc0b1dc56eb",
+      "sha256": "48ebd1593827cc5e5ffae8918e519d5d5c73ae1cc03027245d4ecfd191613a19",
+      "size": 126419
     },
     {
       "name": "lean-reproduction.zip",
@@ -53,5 +53,9 @@
       "sha256": "b12311f41a1bcbcf7eaf9374a2ff923c082c6ab06ff34ca9b79e591bef5b18fe",
       "size": 155131
     }
-  ]
+  ],
+  "document_title_en": "Uniform Average Mixing of Continuous-Time Quantum Walks on All Cycle Graphs",
+  "document_title_zh": "全体环图上连续时间量子行走的均匀平均混合",
+  "revision_scope": "Title, running headers, PDF title metadata, and documentation only. No mathematical body or formal source changes.",
+  "previous_publication_commit": "d74abbf55ec40e9fcc62e64f11ff8dc240ceac51"
 }
