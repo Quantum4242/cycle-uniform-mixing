@@ -7,39 +7,39 @@
   "artifacts": [
     {
       "name": "paper-en.pdf",
-      "sha": "ff00df0db90e1da3bc27844aaf92c8030339192c",
-      "sha256": "9c8b2bb8a4e42c34a12631578e7e85eb779db42ddf3578f848d50bc5ad68135c",
-      "size": 396699
+      "sha": "b21d3fa41617279b01e52b863fc6671fe6badb08",
+      "sha256": "62fe25713ee98697f449e066fac07a44726166c46a709792ae57ff0e8a5fd868",
+      "size": 397563
     },
     {
       "name": "paper-zh.pdf",
-      "sha": "0a47e9b643c0e17d89bc623a739103ffb2b905d9",
-      "sha256": "c3c0aefc7770b1e9667532426e9cead91953d77173a2de7bb25cb03af0ba115e",
-      "size": 370664
+      "sha": "d01cb7745c07e633c641ad87e0406a93dd0ac534",
+      "sha256": "cb04e0aea3bfe4bcea62c755daae4f22a3650d3906d5d2f63bb09b7da88b482f",
+      "size": 371590
     },
     {
       "name": "mathematical-supplement.pdf",
-      "sha": "2e35f0fd279efa4f4b6ddf9aa7bb00ae86bb458a",
-      "sha256": "af9d93621d8b3688fefea44e8aa9cce8a3756f699df6630847ff9138f1c8df17",
-      "size": 571040
+      "sha": "f82506ead5f56a8c951e5dcad4b305c803c281c2",
+      "sha256": "1799976c9c213a596aa3dcf2ea7001f3a4828e2c74aa3f198241c5edfb132fea",
+      "size": 569044
     },
     {
       "name": "paper-en-latex.zip",
-      "sha": "8c04439ff6263abe868baf831bb7847084766db4",
-      "sha256": "53ea9930be86623a164b21ac205bb2d69108ef05cca66b0f2028c87ff7ae6fa7",
-      "size": 51373
+      "sha": "86b05455c21310d43daaa05050482d6d2bf4d907",
+      "sha256": "931081a1b4baa0f514e910b1f01cfd36132bd2333bfca5be6e1a968145333614",
+      "size": 51571
     },
     {
       "name": "paper-zh-latex.zip",
-      "sha": "28e0db977d5078df97af207341ecb7c3b0a43344",
-      "sha256": "37abf1029d6ad7868832bc58a7cdf32506d82797702e302e320f112aaea6f6f7",
-      "size": 53792
+      "sha": "cdb221ceea9128645d06748c5589b80f0869489b",
+      "sha256": "11787a4a9b782645bacc45334ab9ae838bcc9b6228c6a8e9c4b58912b217ae73",
+      "size": 54015
     },
     {
       "name": "mathematical-supplement-latex.zip",
-      "sha": "ce4c6323026bab0edfc1e9533dca9fc0b1dc56eb",
-      "sha256": "48ebd1593827cc5e5ffae8918e519d5d5c73ae1cc03027245d4ecfd191613a19",
-      "size": 126419
+      "sha": "3201f30d750134969486539b503993e866a97d60",
+      "sha256": "0448b4cf778a038bc74609b60a914ca24e56206f1a301e0191798a034829f1e0",
+      "size": 125613
     },
     {
       "name": "lean-reproduction.zip",
@@ -52,10 +52,17 @@
       "sha": "881b5386cf0f3e41a5cdde90ba36110329322e60",
       "sha256": "b12311f41a1bcbcf7eaf9374a2ff923c082c6ab06ff34ca9b79e591bef5b18fe",
       "size": 155131
+    },
+    {
+      "name": "c30-illustration.zip",
+      "sha": "0a94f9f170e332e6e7c57238d8a8b5785fd40774",
+      "sha256": "a3decf054df8afb6fa6ed065af30be375a561b4e9f9d9d437af5083b65793f69",
+      "size": 22723
     }
   ],
   "document_title_en": "Uniform Average Mixing of Continuous-Time Quantum Walks on All Cycle Graphs",
   "document_title_zh": "全体环图上连续时间量子行走的均匀平均混合",
-  "revision_scope": "Title, running headers, PDF title metadata, and documentation only. No mathematical body or formal source changes.",
-  "previous_publication_commit": "d74abbf55ec40e9fcc62e64f11ff8dc240ceac51"
+  "revision_scope": "Editorial-only: standardized titles, direct Kuprel attribution, public reproduction instructions and C30 numerical figure archive; no mathematical formula, theorem, Lean source, verifier or certified dependency changes.",
+  "previous_publication_commit": "b0dff3904305a5d71eab65817773885e3effccb3",
+  "initial_publication_commit": "d74abbf55ec40e9fcc62e64f11ff8dc240ceac51"
 }

@@ -8,8 +8,9 @@ This repository contains the machine-checked cycle graph theorem and its standal
 - [Complete mathematical supplement](artifacts/mathematical-supplement.pdf)
 - [Standalone Lean reproduction ZIP](artifacts/lean-reproduction.zip) · [Exact arithmetic certificates](artifacts/arithmetic-certificates.zip)
 - [Editable LaTeX sources and artifact checksums](artifacts/README.md)
+- [C30 figure data and numerical reproduction](artifacts/c30-illustration.zip)
 
-The manuscript titles and running headers were revised to follow the established term “uniform average mixing”; the mathematical text, Lean source, and verification results are unchanged. The initially published version remains available at commit `d74abbf55ec40e9fcc62e64f11ff8dc240ceac51`.
+The manuscript titles and running headers follow the established term “uniform average mixing”. A subsequent editorial audit added direct attribution to Kuprel’s finite cosine quadrature, corrected the supplement’s public reproduction commands, and released the C30 figure inputs and verifier. All mathematical formulas, Lean source, and verification results remain unchanged. The initially published version remains available at commit `d74abbf55ec40e9fcc62e64f11ff8dc240ceac51`.
 
 All three manuscripts omit personal bylines and include an AI-use disclosure. The formal result is verified; external peer review and priority are separate questions.
 
