@@ -1,5 +1,5 @@
 {
-  "candidate_status": "private release candidate; publication and licensing pending",
+  "candidate_status": "Verified standalone source reproduction package; no project-wide license granted",
   "source_snapshot": "8c85a3f2aea82c270a986ab4482adef2d9c31cc2",
   "static_project_import_closure": {
     "root": "CyclePilotAllCycleTheorem",
@@ -73,7 +73,22 @@
   "verification_status_at_assembly": {
     "local_final_compiler_and_official_checker": "passed",
     "original_423_module_checked_incremental_run": "passed; 31 fresh, 392 verified reuses, exact final source",
-    "original_423_module_full_clean_replay": "separate ongoing validation; not claimed by package",
-    "this_361_module_clean_replay": "original byte-exact package undergoing clean replay; comment-only sanitized module requires separate verification"
+    "original_423_module_full_clean_replay": "passed; 423 fresh compilations and official replays, zero project-object reuse",
+    "this_361_module_clean_replay": "passed on sanitized exact source and workflow bytes, see VERIFICATION.md"
+  },
+  "standalone_clean_replay": {
+    "repository": "Quantum4242/cycle-uniform-mixing",
+    "workflow_run_id": 51961093053,
+    "workflow_job_id": 160654320406,
+    "verified_commit": "8091596127e24b41b54869ecb698eb7807d0ad08",
+    "verified_package_tree": "57f2401fdf9cf423250cc18b529fd425ca97a842",
+    "completed_utc": "2026-12-26T15:26:44Z",
+    "fresh_compilations": 361,
+    "official_replays": 361,
+    "verified_reuses": 0,
+    "standard_axiom_list_reports": 1325,
+    "axiom_free_reports": 2,
+    "unexpected_axioms": 0,
+    "terminal_gate": "PASS: exact full replay groups, fresh-only summary, all final standard axiom audits, and source/object/dependency manifest verified"
   }
 }
