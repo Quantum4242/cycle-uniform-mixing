@@ -1,0 +1,79 @@
+{
+  "candidate_status": "private release candidate; publication and licensing pending",
+  "source_snapshot": "8c85a3f2aea82c270a986ab4482adef2d9c31cc2",
+  "static_project_import_closure": {
+    "root": "CyclePilotAllCycleTheorem",
+    "module_count": 361,
+    "physical_lines": 41101,
+    "source_bytes": 1800206,
+    "all_git_blobs_matched": 360,
+    "comment_only_sanitization": {
+      "module": "CyclePilotRelation",
+      "line": 10,
+      "original_sha256": "0bf0688584a3c4329707efc8a5b3a5c6e83adcdfe68fa32c33e4b315a65b6567",
+      "original_git_blob_sha1": "f676c3300a4fdbd625a04d9999d1d7a97d80917f",
+      "packaged_sha256": "7565dc7e06e1c8f62034f2d9be88a9ad60240f33fe740429fd64417d8f399f0a",
+      "packaged_git_blob_sha1": "a425e0a7b5f57266da137f7af580fe688f07d11d",
+      "same_byte_length": true,
+      "same_line_count": true,
+      "scope": "module documentation comment only; executable Lean source unchanged"
+    }
+  },
+  "toolchain": {
+    "lean": "v4.36.0",
+    "lean_revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+  },
+  "final_source": {
+    "module": "CyclePilotAllCycleTheorem",
+    "sha256": "4bd3fba521a218f734bc773ea36ac1b01199399ea75e5a3a727873b862290a19",
+    "git_blob_sha1": "85957e334701fe4d54ab19d8318a17877d19bfdf"
+  },
+  "exact_helper_and_upstream_blobs": {
+    "scripts/cycle-lean-bootstrap.sh": {
+      "source_snapshot": "8c85a3f2aea82c270a986ab4482adef2d9c31cc2",
+      "source_path": "research-history/2026-12-25-lean-pilot/cycle-lean-bootstrap.sh",
+      "git_blob_sha1": "10015407e01c3447f060045fa393aa4f9f470482"
+    },
+    "scripts/cycle-lean-replay.py": {
+      "source_snapshot": "8c85a3f2aea82c270a986ab4482adef2d9c31cc2",
+      "source_path": "research-history/2026-12-25-lean-pilot/cycle-lean-replay.py",
+      "git_blob_sha1": "1a69e610c4af6fab6e4a7e31db5aed6a1212f0f0"
+    },
+    "scripts/test-cycle-lean-replay.py": {
+      "source_snapshot": "8c85a3f2aea82c270a986ab4482adef2d9c31cc2",
+      "source_path": "research-history/2026-12-25-lean-pilot/test-cycle-lean-replay.py",
+      "git_blob_sha1": "5cdbb0d7b59af8d555cf1424b96e508b58eea5dc"
+    },
+    "dependencies/mathlib-lake-manifest.json": {
+      "upstream": "https://github.com/leanprover-community/mathlib4",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source_path": "lake-manifest.json",
+      "git_blob_sha1": "cfae335763cd8a978c9ea420c6c3998abf70acab"
+    },
+    "dependencies/mathlib-lean-toolchain": {
+      "upstream": "https://github.com/leanprover-community/mathlib4",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source_path": "lean-toolchain",
+      "git_blob_sha1": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    "third_party/Mathlib-LICENSE-Apache-2.0.txt": {
+      "upstream": "https://github.com/leanprover-community/mathlib4",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source_path": "LICENSE",
+      "git_blob_sha1": "8dada3edaf50dbc082c9a125058f25def75e625a"
+    },
+    "third_party/Lean-LICENSE-Apache-2.0.txt": {
+      "upstream": "https://github.com/leanprover/lean4",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source_path": "LICENSE",
+      "git_blob_sha1": "813da297567374691eaae7a88739dbbefd2afdfd"
+    }
+  },
+  "verification_status_at_assembly": {
+    "local_final_compiler_and_official_checker": "passed",
+    "original_423_module_checked_incremental_run": "passed; 31 fresh, 392 verified reuses, exact final source",
+    "original_423_module_full_clean_replay": "separate ongoing validation; not claimed by package",
+    "this_361_module_clean_replay": "original byte-exact package undergoing clean replay; comment-only sanitized module requires separate verification"
+  }
+}
