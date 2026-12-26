@@ -1,0 +1,57 @@
+{
+  "release_status": "Publication-layout files and independently replayed source; not a claim of peer review or priority.",
+  "formal_basis_commit": "8091596127e24b41b54869ecb698eb7807d0ad08",
+  "source_only_documentation_commit": "9e62d1fd70401ca22cfb47caf7ee6c5e8656c587",
+  "standalone_github_actions_run": 51961093053,
+  "formal_modules": 361,
+  "artifacts": [
+    {
+      "name": "paper-en.pdf",
+      "sha": "964e7dc130d057db76038f1f93bedbdf4d238429",
+      "sha256": "25ab944abb0767519312646a0eb538a7a99ef19dbbd8d195986fd23116f92eb3",
+      "size": 396313
+    },
+    {
+      "name": "paper-zh.pdf",
+      "sha": "3b4c7b9de6da0c6dd76fe704b65169406692dcdf",
+      "sha256": "b0f1774764d891ee13069c48a818d90df0e376847300e8e14d7e4e71183e0811",
+      "size": 370334
+    },
+    {
+      "name": "mathematical-supplement.pdf",
+      "sha": "fa1bd35492a56771925628a900d744fa4e79530e",
+      "sha256": "6cb732164b92af450a6f339ee87bfa166ed4b59acc64507c554cfcc15120bc35",
+      "size": 570561
+    },
+    {
+      "name": "paper-en-latex.zip",
+      "sha": "4216b9b1c804b00196e7fabe91bc0a97254bade8",
+      "sha256": "b372d0f34514ae8ab390708f92a3ac9932749489f5eac960ee22141b127583ad",
+      "size": 51369
+    },
+    {
+      "name": "paper-zh-latex.zip",
+      "sha": "fcf827d80844aa37fb617563eea4c378dd41cef2",
+      "sha256": "2cc935e9679bc122c17ee42d30eb10f7b0d3d75a32ae80ebf1a6de1b49f2bb0a",
+      "size": 53788
+    },
+    {
+      "name": "mathematical-supplement-latex.zip",
+      "sha": "478c0d7d851bc8526e987710744e4c2632c129cd",
+      "sha256": "6d5d8ffaef7d50f33da2b90c59a073c0db90201808df3a88c8ed84f1f25edcd6",
+      "size": 126402
+    },
+    {
+      "name": "lean-reproduction.zip",
+      "sha": "c37d2d188ca6cca4796be69681f51f97cd51225f",
+      "sha256": "fb5d0e9299bea32b9ace38590ba2c0aabb6e9ae3666c79a64b7bb03f8e980586",
+      "size": 757668
+    },
+    {
+      "name": "arithmetic-certificates.zip",
+      "sha": "881b5386cf0f3e41a5cdde90ba36110329322e60",
+      "sha256": "b12311f41a1bcbcf7eaf9374a2ff923c082c6ab06ff34ca9b79e591bef5b18fe",
+      "size": 155131
+    }
+  ]
+}

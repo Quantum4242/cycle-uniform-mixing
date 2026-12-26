@@ -1,4 +1,4 @@
-# Mathematical attribution and related work (publication review pending)
+# Mathematical attribution and related work
 
 These references preserve the mathematical provenance already identified for the proof route. This is not a comprehensive priority clearance, nor an assertion that all the cited results are used as imported Lean declarations.
 
@@ -13,4 +13,4 @@ These references preserve the mathematical provenance already identified for the
 - Lam–Leung, [DOI 10.1006/jabr.1999.8089](https://doi.org/10.1006/jabr.1999.8089): prior mathematical context for vanishing sums of roots of unity, not a claim that all signed integral relations used here follow from that one theorem.
 - Classical Fourier/character orthogonality, Chinese remainder arithmetic, cyclotomic root relationships, compact convex geometry, Carathéodory support compression and Fejér-type positive constructions are standard tools. The source directly adapts an existing Mathlib Bertrand proof with its attribution preserved; see `third_party/NOTICES.md`.
 
-Before public release, complete the bibliography and priority review against the exact final proof and manuscript. Do not conflate known individual-cycle results, path results, instantaneous mixing, ordinary Cesàro mixing, or arbitrary-graph classification with the proposed contribution.
+The full numbered bibliography is in the [English paper](artifacts/paper-en.pdf) and [中文论文](artifacts/paper-zh.pdf). The related-work review distinguishes known individual-cycle results, path results, instantaneous mixing, ordinary Cesàro mixing, and arbitrary-graph classification from this theorem. It does not establish exclusive priority.

@@ -2,6 +2,15 @@
 
 This repository contains the machine-checked cycle graph theorem and its standalone reproduction package. See [verification evidence](VERIFICATION.md), [rights and third-party material](RIGHTS.md), and [mathematical references](REFERENCES.md). The account hosting this repository does not establish the author byline of a separate anonymous manuscript.
 
+## Paper and reproducibility files
+
+- [English paper](artifacts/paper-en.pdf) · [中文论文](artifacts/paper-zh.pdf)
+- [Complete mathematical supplement](artifacts/mathematical-supplement.pdf)
+- [Standalone Lean reproduction ZIP](artifacts/lean-reproduction.zip) · [Exact arithmetic certificates](artifacts/arithmetic-certificates.zip)
+- [Editable LaTeX sources and artifact checksums](artifacts/README.md)
+
+All three manuscripts omit personal bylines and include an AI-use disclosure. The formal result is verified; external peer review and priority are separate questions.
+
 ## Formal result
 
 For every ordinary simple unweighted cycle graph $C_n$, $n\ge3$, with adjacency matrix $A$, there is a finite probability law on strictly positive real observation times such that the expected continuous-time quantum-walk transition probability from any vertex to any other vertex is exactly $1/n$.
